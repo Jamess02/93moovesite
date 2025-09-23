@@ -4,7 +4,7 @@ export default function Home() {
   return (
       <div
           className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-          <header class="flex-grow flex flex-col justify-center items-center px-8">
+          <header className="flex-grow flex flex-col justify-center items-center px-8">
           <h1 className="text-5xl font-bold text-white text-center mb-8">Welcome to Brand Name</h1>
           <p className="text-white text-lg text-center mb-12">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               Nulla
