@@ -67,7 +67,7 @@ export default function Home() {
                             <br />Explorez, réservez et profitez… Votre prochaine aventure commence ici 🚀
                         </p>
                         <Link href="/add" className="mx-auto inline-flex items-center rounded-lg border-2 border-white px-4 py-2 text-sm font-medium text-white hover:bg-gray-700 focus:ring-4 focus:ring-gray-800">
-                            Cours/Activité
+                            Future barre de recherche
                             <svg className="ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
                                       d="M16 12H4m12 0-4 4m4-4-4-4m3-4h2a3 3 0 013 3v10a3 3 0 01-3 3h-2" />
