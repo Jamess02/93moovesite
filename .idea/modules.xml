@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/bdd93moove.iml" filepath="$PROJECT_DIR$/bdd93moove.iml" />
+      <module fileurl="file://$PROJECT_DIR$/93moove_project.iml" filepath="$PROJECT_DIR$/93moove_project.iml" />
     </modules>
   </component>
 </project>
