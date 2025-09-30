@@ -105,7 +105,7 @@ export default function Home() {
             <section className="text-center py-12 px-4">
                 <h2 className="text-2xl font-bold">Cours disponibles</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-8">
-                    {["Cardiology", "Neurology", "Pediatrics", "Oncology"].map((course, i) => (
+                    {["Piano", "vélo", "échecs", "peinture"].map((course, i) => (
                         <div key={i} className="p-4 shadow-lg rounded-lg bg-yellow-100 hover:bg-yellow-200 transition-colors">
                             <h3 className="text-xl font-bold">{course}</h3>
                         </div>
@@ -183,7 +183,7 @@ export default function Home() {
             </section>
 
             <footer className="bg-yellow-500 text-white text-center py-8">
-                <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par Binary Boats ⛵</p>
+                <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par 93MooveGoat🐐</p>
             </footer>
         </>
     );
