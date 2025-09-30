@@ -183,7 +183,7 @@ export default function Home() {
             </section>
 
             <footer className="bg-yellow-500 text-white text-center py-8">
-                <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par Binary Boats ⛵</p>
+                <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par 93MooveGoat🐐</p>
             </footer>
         </>
     );
