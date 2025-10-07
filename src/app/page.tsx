@@ -139,7 +139,7 @@ export default function Home() {
             <section className="text-center py-12 px-4">
                 <h2 className="text-2xl font-bold">Cours disponibles</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-8">
-                    {["Cardiology", "Neurology", "Pediatrics", "Oncology"].map((course, i) => (
+                    {["Piano", "Vélo", "Peinture", "Jeux de société"].map((course, i) => (
                         <div key={i} className="p-4 shadow-lg rounded-lg bg-blue-100 hover:bg-blue-200 transition-colors">
                             <h3 className="text-xl font-bold">{course}</h3>
                         </div>
