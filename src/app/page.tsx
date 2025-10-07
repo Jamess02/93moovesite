@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Home() {
     return (
-        <>
+        <div>
             <header className="w-full">
                 <nav className="border-gray-200 bg-gray-900 py-2.5">
                     <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between px-4">
@@ -28,17 +28,17 @@ export default function Home() {
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link href="/coursactivité" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                    <Link href="/coursactivite" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
                                         Cours/Activité
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link href="/coursactivité/planning" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                    <Link href="/src/app/coursactivite/planning" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
                                         Planning
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link href="/àpropos" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                    <Link href="/apropos" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
                                         À propos
                                     </Link>
                                 </li>
@@ -49,7 +49,9 @@ export default function Home() {
             </header>
 
             {/* Section de bienvenue */}
-            <div className="relative bg-gray-900">
+            <div style={{
+                backgroundImage: `url("https://contents.mediadecathlon.com/p2542907/k$c3be185bbe9a002903bc25b9d2916f9a/1920x0/1327pt884/2654xcr817/photo_jogging.jpg?format=auto")`
+            }}>
                 <div className="absolute inset-x-0 bottom-0">
                     <svg viewBox="0 0 224 12" fill="currentColor" className="-mb-1 w-full text-white" preserveAspectRatio="none">
                         <path d="M0,0 C48.8902582,6.27314026 86.2235915,9.40971039 112,9.40971039 C137.776408,9.40971039 175.109742,6.27314026 224,0 L224,12.0441132 L0,12.0441132 L0,0 Z"></path>
@@ -75,7 +77,6 @@ export default function Home() {
                             />
                             <div className="absolute right-0 inset-y-0 flex items-center">
                                 <svg
-                                    xmlns="http://www.w3.org/2000/svg"
                                     className="-ml-1 mr-3 h-5 w-5 text-gray-400 hover:text-gray-500"
                                     fill="none"
                                     viewBox="0 0 24 24"
@@ -219,6 +220,6 @@ export default function Home() {
             <footer className="bg-blue-500 text-white text-center py-8">
                 <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par 93MooveGoat🐐</p>
             </footer>
-        </>
+        </div>
     );
 }
