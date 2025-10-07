@@ -1,3 +1,8 @@
+// @ts-ignore
+import { PrismaClient } from "@prisma/client";
+
+const globalForPrisma = global as unknown as { prisma: PrismaClient };
+
 import Image from "next/image";
 import Link from "next/link";
 
