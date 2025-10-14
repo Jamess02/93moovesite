@@ -1,3 +1,8 @@
+let prisma;
+const intervenant = await prisma.intervenant.findMany({
+    include: { inscriptions: true },
+});
+
 import Image from "next/image";
 import Link from "next/link";
 
