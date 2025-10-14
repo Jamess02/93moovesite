@@ -11,13 +11,8 @@ export default function Home() {
                             <span className="self-center text-xl font-semibold whitespace-nowrap text-white">93Moove</span>
                         </Link>
                         <div className="flex items-center lg:order-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-white mr-2" fill="none"
-                                 viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
-                                      d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-                            </svg>
-                            <Link href="/guest" className="rounded-lg border-2 border-white px-4 py-2 text-sm leading-[24px] font-medium text-white hover:bg-gray-50 focus:ring-4 focus:ring-gray-300 focus:outline-none dark:hover:bg-gray-700 dark:focus:ring-gray-800">
-                                Log in
+                            <Link href="/seconnecter" className="rounded-lg border-2 border-white px-4 py-2 text-sm leading-[24px] font-medium text-white hover:bg-gray-50 focus:ring-4 focus:ring-gray-300 focus:outline-none dark:hover:bg-gray-700 dark:focus:ring-gray-800">
+                                Se Connecter
                             </Link>
                         </div>
                         <div className="hidden w-full items-center justify-between lg:order-1 lg:flex lg:w-auto" id="mobile-menu-2">
@@ -29,11 +24,11 @@ export default function Home() {
                                 </li>
                                 <li>
                                     <Link href="/coursactivite" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
-                                        Cours/Activité
+                                        Cours/Activités
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link href="/src/app/coursactivite/planning" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                    <Link href="/coursactivite/planning" className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
                                         Planning
                                     </Link>
                                 </li>
@@ -48,7 +43,6 @@ export default function Home() {
                 </nav>
             </header>
 
-            {/* Section de bienvenue */}
             <div style={{
                 backgroundImage: `url("https://contents.mediadecathlon.com/p2542907/k$c3be185bbe9a002903bc25b9d2916f9a/1920x0/1327pt884/2654xcr817/photo_jogging.jpg?format=auto")`
             }}>
@@ -93,7 +87,6 @@ export default function Home() {
 
                             <div className="absolute left-0 inset-y-0 flex items-center">
                                 <svg
-                                    xmlns="http://www.w3.org/2000/svg"
                                     className="h-6 w-6 ml-3 text-gray-400 hover:text-gray-500"
                                     fill="none"
                                     viewBox="0 0 24 24"
