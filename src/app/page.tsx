@@ -17,44 +17,6 @@ export default function Home() {
                             expériences inoubliables !
                             <br/>Explorez, réservez et profitez… Votre prochaine aventure commence ici 🚀
                         </p>
-                        <div className="relative">
-                            <input
-                                className="appearance-none border-2 pl-10 border-gray-300 hover:border-gray-400 transition-colors rounded-md w-full py-2 px-3 text-white leading-tight focus:outline-none focus:ring-purple-600 focus:border-purple-600 focus:shadow-outline"
-                                type="text"
-                                placeholder="Que cherchez-vous?"
-                            />
-                            <div className="absolute right-0 inset-y-0 flex items-center">
-                                <svg
-                                    className="-ml-1 mr-3 h-5 w-5 text-gray-400 hover:text-gray-500"
-                                    fill="none"
-                                    viewBox="0 0 24 24"
-                                    stroke="currentColor"
-                                >
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="2"
-                                        d="M6 18L18 6M6 6l12 12"
-                                    />
-                                </svg>
-                            </div>
-
-                            <div className="absolute left-0 inset-y-0 flex items-center">
-                                <svg
-                                    className="h-6 w-6 ml-3 text-gray-400 hover:text-gray-500"
-                                    fill="none"
-                                    viewBox="0 0 24 24"
-                                    stroke="currentColor"
-                                >
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="2"
-                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                    />
-                                </svg>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -139,18 +101,63 @@ export default function Home() {
             </section>
 
             <section className="bg-gray-100" id="aboutus">
-                <div className="container mx-auto py-16 px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-8">
-                        <div className="max-w-lg">
-                            <h2 className="text-3xl font-bold text-gray-800 mb-8 text-center">Quelque chose</h2>
-                            <p className="mt-4 text-gray-600 text-lg">Deez</p>
+                    <h3 className="font-semibold p-1">Commentaires des utilisateurs</h3>
+                        <div className="container mx-auto py-16 px-4 sm:px-6 lg:px-8">
+                            <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+                                <div className="max-w-lg mx-auto border px-6 py-4 rounded-lg">
+                                    <div className="flex items-center mb-6">
+                                        <img src="https://randomuser.me/api/portraits/men/97.jpg" alt="Avatar"
+                                             className="w-12 h-12 rounded-full mr-4"/>
+                                        <div>
+                                            <div className="text-lg font-medium text-gray-800">John Doe</div>
+                                            <div className="text-gray-500">2 hours ago</div>
+                                        </div>
+                                    </div>
+                                    <p className="text-lg leading-relaxed mb-6">Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed sit amet lorem
+                                        nulla. Donec consequat urna a tortor sagittis lobortis.</p>
+                                    <div className="flex justify-between items-center">
+                                        <div>
+                                            <a href="#" className="text-gray-500 hover:text-gray-700 mr-4"><i
+                                                className="far fa-thumbs-up"></i> Like</a>
+                                            <a href="#" className="text-gray-500 hover:text-gray-700"><i
+                                                className="far fa-comment-alt"></i> Reply</a>
+                                        </div>
+                                        <div className="flex items-center">
+                                            <a href="#" className="text-gray-500 hover:text-gray-700 mr-4"><i
+                                                className="far fa-flag"></i> Report</a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div className="max-w-lg mx-auto border px-6 py-4 rounded-lg">
+                                    <div className="flex items-center mb-6">
+                                        <img src="https://randomuser.me/api/portraits/men/97.jpg" alt="Avatar"
+                                             className="w-12 h-12 rounded-full mr-4"/>
+                                        <div>
+                                            <div className="text-lg font-medium text-gray-800">John Doe</div>
+                                            <div className="text-gray-500">2 hours ago</div>
+                                        </div>
+                                    </div>
+                                    <p className="text-lg leading-relaxed mb-6">Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed sit amet lorem
+                                        nulla. Donec consequat urna a tortor sagittis lobortis.</p>
+                                    <div className="flex justify-between items-center">
+                                        <div>
+                                            <a href="#" className="text-gray-500 hover:text-gray-700 mr-4"><i
+                                                className="far fa-thumbs-up"></i> Like</a>
+                                            <a href="#" className="text-gray-500 hover:text-gray-700"><i
+                                                className="far fa-comment-alt"></i> Reply</a>
+                                        </div>
+                                        <div className="flex items-center">
+                                            <a href="#" className="text-gray-500 hover:text-gray-700 mr-4"><i
+                                                className="far fa-flag"></i> Report</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div className="mt-12 md:mt-0">
-                            <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86" alt="About Us"
-                                 className="object-cover rounded-lg shadow-md"/>
-                        </div>
-                    </div>
-                </div>
             </section>
         </div>
-    )}
+)
+}
