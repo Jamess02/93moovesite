@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,11 +25,62 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+
+    <header className="w-full">
+        <nav className="border-gray-200 bg-gray-900 py-2.5">
+            <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between px-4">
+                <Link href="/" className="flex items-center">
+                            <span
+                                className="self-center text-xl font-semibold whitespace-nowrap text-white">93Moove</span>
+                </Link>
+                <div className="flex items-center lg:order-2">
+                    <Link href="/seconnecter"
+                          className="rounded-lg border-2 border-white px-4 py-2 text-sm leading-[24px] font-medium text-white hover:bg-gray-50 focus:ring-4 focus:ring-gray-300 focus:outline-none dark:hover:bg-gray-700 dark:focus:ring-gray-800">
+                        Se Connecter
+                    </Link>
+                </div>
+                <div className="hidden w-full items-center justify-between lg:order-1 lg:flex lg:w-auto"
+                     id="mobile-menu-2">
+                    <ul className="mt-4 flex flex-col font-medium lg:mt-0 lg:flex-row lg:space-x-8">
+                        <li>
+                            <Link href="/"
+                                  className="block border-b py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent lg:hover:text-purple-700">
+                                Accueil
+                            </Link>
+                        </li>
+                        <li>
+                            <Link href="/coursactivite"
+                                  className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                Cours/Activités
+                            </Link>
+                        </li>
+                        <li>
+                            <Link href="/coursactivite/planning"
+                                  className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                Planning
+                            </Link>
+                        </li>
+                        <li>
+                            <Link href="/apropos"
+                                  className="block border-b border-gray-700 py-2 pr-4 pl-3 text-gray-400 hover:text-white lg:border-0 lg:p-0 lg:hover:bg-transparent">
+                                À propos
+                            </Link>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {children}
       </body>
+
+    <footer className="bg-gray-900 text-white text-center py-8">
+        <p>&copy; 93MooveGoat. Tous droits réservés. Réalisé par 93MooveGoat🐐</p>
+    </footer>
+
     </html>
   );
 }
