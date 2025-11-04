@@ -8,53 +8,113 @@ generator client {
 
 datasource db {
   provider = "sqlite"
-  url      = "file:./app.db"
+  url      = env("DATABASE_URL")
 }
+
 model Cours {
-id Int @id @default(autoincrement())
-name String
-style String
-createdAt DateTime @default(now())
-updatedAt DateTime @updatedAt
+  id        Int      @id @default(autoincrement())
+  name      String
+  style     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }
 
 model Rdv {
-  id Int @id @default(autoincrement())
-  name String // Nom du client
-  date DateTime // Date et heure du RDV
-  comment String? // Optionnel : commentaire de l'adhérent
-  artiste Adherent @relation(fields: [adherent], references: [id])
+  id        Int      @id @default(autoincrement())
+  name      String // Nom du client
+  date      DateTime // Date et heure du RDV
+  comment   String? // Optionnel : commentaire de l'adhérent
   artisteId Int
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
-model Adherent {
-  id            Int           @id @default(autoincrement())
-  nom           String
-  prenom        String
-  email         String        @unique
-  inscriptions  Inscription[]
 
+model Adherent {
+  id           Int           @id @default(autoincrement())
+  nom          String
+  prenom       String
+  email        String        @unique
+  inscriptions Inscription[]
 }
+
 model Intervenant {
-  id            Int           @id @default(autoincrement())
-  nom           String
-  prenom        String
-  email         String        @unique
-  specialite    String?
-  inscriptions  Inscription[] // relation 1 -> N
+  id           Int           @id @default(autoincrement())
+  nom          String
+  prenom       String
+  email        String        @unique
+  specialite   String?
+  inscriptions Inscription[] // relation 1 -> N
 }
+
 model Inscription {
-  id            Int          @id @default(autoincrement())
-  date          DateTime     @default(now())
-  commentaire   String?
+  id          Int      @id @default(autoincrement())
+  date        DateTime @default(now())
+  commentaire String?
 
   // Relations
-  adherentId    Int
-  adherent      Adherent      @relation(fields: [adherentId], references: [id])
+  adherentId Int
+  adherent   Adherent @relation(fields: [adherentId], references: [id])
 
   intervenantId Int
-  intervenant   Intervenant   @relation(fields: [intervenantId], references: [id])
+  intervenant   Intervenant @relation(fields: [intervenantId], references: [id])
 }
 
+model User {
+  id            String    @id
+  name          String
+  email         String
+  emailVerified Boolean   @default(false)
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @default(now()) @updatedAt
+  sessions      Session[]
+  accounts      Account[]
 
+  @@unique([email])
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([token])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @default(now()) @updatedAt
+
+  @@map("verification")
+}

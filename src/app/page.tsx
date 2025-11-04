@@ -1,12 +1,19 @@
-let prisma;
-const intervenant = await prisma.intervenant.findMany({
-    include: { inscriptions: true },
-});
 
-import Image from "next/image";
-import Link from "next/link";
+import { PrismaClient } from "@prisma/client";
 
-export default function Home() {
+const prisma = new PrismaClient();
+
+import Link from "next/link"; // tu peux le garder ici
+// import Image from "next/image"; // garde-le aussi si tu t’en sers plus tard
+
+
+
+export default async function Home() {
+    // 👉 Cette partie s'exécute côté serveur, Prisma fonctionne ici
+    const intervenants = await prisma.intervenant.findMany({
+        include: { inscriptions: true },
+    });
+
     return (
         <>
             <header className="w-full">
