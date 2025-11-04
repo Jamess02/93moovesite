@@ -31,7 +31,7 @@ export default function RootLayout({
             <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between px-4">
                 <Link href="/" className="flex items-center">
                             <span
-                                className="self-center text-xl font-semibold whitespace-nowrap text-white">93Moove</span>
+                                className="self-center text-xl font-semibold whitespace-nowrap text-white">🏃93Moove</span>
                 </Link>
                 <div className="flex items-center lg:order-2">
                     <Link href="/seconnecter"
