@@ -39,7 +39,7 @@ export default function ActivitiesPage() {
                             className="rounded-t-xl h-48 w-full object-cover"
                         />
                         <div className="p-5">
-                            <h3 className="font-semibold text-xl">{act.title}</h3>
+                            <h3 className="text-gray-900 font-semibold text-xl">{act.title}</h3>
                             <p className="text-gray-600 text-sm mt-2">{act.desc}</p>
                             <p className="mt-4 text-yellow-500 font-semibold">Voir plus →</p>
                         </div>

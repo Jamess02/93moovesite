@@ -71,10 +71,10 @@ export default function RootLayout({
                 <div>
                     <h3 className="font-semibold mb-3">Navigation</h3>
                     <ul className="space-y-2 text-gray-400">
-                        <li><a href="/app/page.tsx">Accueil</a></li>
-                        <li><a href="/activities/page.tsx">Activités</a></li>
-                        <li><a href="/events/page.tsx">Événements</a></li>
-                        <li><a href="/contact/page.tsx">Contact</a></li>
+                        <li><a href="/ ">Accueil</a></li>
+                        <li><a href="/activites">Activités</a></li>
+                        <li><a href="/events">Événements</a></li>
+                        <li><a href="/contact">Contact</a></li>
                     </ul>
                 </div>
 

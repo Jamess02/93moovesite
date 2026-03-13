@@ -37,7 +37,7 @@ export default function ActivityPage({ params }: Props) {
                 className="rounded-xl mb-6 w-full h-80 object-cover"
             />
 
-            <p className="text-gray-700 mb-8">{activity.desc}</p>
+            <p className="text-white mb-8">{activity.desc}</p>
 
             <h2 className="text-2xl font-semibold mb-4">S’inscrire à cette activité</h2>
             <form className="flex flex-col gap-4 max-w-md">
