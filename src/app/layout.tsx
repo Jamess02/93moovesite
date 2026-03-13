@@ -37,8 +37,8 @@ export default function RootLayout({
 
                 {/* Menu */}
                 <nav className="hidden md:flex gap-8">
-                    <a href="/page.tsx" className="hover:text-yellow-400">Accueil</a>
-                    <a href="/activities" className="hover:text-yellow-400">Activités</a>
+                    <a href="/ " className="hover:text-yellow-400">Accueil</a>
+                    <a href="/activites" className="hover:text-yellow-400">Activités</a>
                     <a href="/events" className="hover:text-yellow-400">Événements</a>
                     <a href="/gallery" className="hover:text-yellow-400">Galerie</a>
                     <a href="/contact" className="hover:text-yellow-400">Contact</a>
@@ -71,10 +71,10 @@ export default function RootLayout({
                 <div>
                     <h3 className="font-semibold mb-3">Navigation</h3>
                     <ul className="space-y-2 text-gray-400">
-                        <li><a href="/home">Accueil</a></li>
-                        <li><a href="/activities">Activités</a></li>
-                        <li><a href="/events">Événements</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/app/page.tsx">Accueil</a></li>
+                        <li><a href="/activities/page.tsx">Activités</a></li>
+                        <li><a href="/events/page.tsx">Événements</a></li>
+                        <li><a href="/contact/page.tsx">Contact</a></li>
                     </ul>
                 </div>
 
