@@ -1,0 +1,5 @@
+DATABASE_URL="postgresql://chen:freigegeben@localhost:5432/93moove?schema=public"
+
+BETTER_AUTH_SECRET="a958ab8795197708535fcc836fc7cca90879b2da9c43ea32858993e0f997ab70"
+
+BETTER_AUTH_URL="http://localhost:3000"

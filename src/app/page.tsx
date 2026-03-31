@@ -20,7 +20,7 @@ export default function Home() {
         {
             title: "Tournois",
             desc: "Compétitions et événements",
-            img: "https://images.unsplash.com/photo-1505842465776-3d90f616310d"
+            img: "https://images.unsplash.com/photo-1771257807779-a72e74deaa11?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
         }
     ];
 
@@ -39,9 +39,9 @@ export default function Home() {
                             Activités, événements et bonne ambiance !
                         </p>
 
-                        <button className="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold">
+                        <a href="/inscription" className="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold">
                             Découvrir les activités
-                        </button>
+                        </a>
                     </div>
 
                     <img
@@ -74,9 +74,9 @@ export default function Home() {
                                 <h3 className="text-gray-900 font-semibold text-xl">{item.title}</h3>
                                 <p className="text-gray-600 text-sm mt-2">{item.desc}</p>
 
-                                <button className="mt-4 text-yellow-500 font-semibold">
+                                <a href="/activites" className="mt-4 text-yellow-500 font-semibold">
                                     Voir plus →
-                                </button>
+                                </a>
                             </div>
                         </div>
                     ))}
@@ -93,9 +93,9 @@ export default function Home() {
                     Participe à nos activités et événements !
                 </p>
 
-                <button className="bg-black text-white px-6 py-3 rounded-lg">
+                <a href="/login" className="bg-black text-white px-6 py-3 rounded-lg">
                     S'inscrire
-                </button>
+                </a>
             </section>
         </div>
     );
